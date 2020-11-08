@@ -1,3 +1,4 @@
-# Index
+# Table of Contents
 
-- [Índice de contenidos](Índice)
+- [Code examples](Code-Examples)
+- [API specification](API)
