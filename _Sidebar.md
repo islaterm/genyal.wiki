@@ -1,4 +1,4 @@
 # Table of Contents
 
-- [Code examples](Code-Examples)
-- [API specification](API)
+1. [Code examples](Code-Examples)
+2. [API specification](API)
