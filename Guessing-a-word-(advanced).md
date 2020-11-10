@@ -17,7 +17,7 @@ factory.generator_args = (Random(8000), string.ascii_lowercase)
 Now, notice that instead of defining a generator function without arguments we defined one that 
 receives a random number generator and an alphabet, and then we set the actual values of these
 arguments.
-This arguments will be used to create al the individuals.
+This arguments will be used to create all the individuals.
 Doing it this way give us more control over the individuals that we're generating and allow us to
 change those values if needed during the execution of the engine (do this only if you **really** 
 know what you're doing).
