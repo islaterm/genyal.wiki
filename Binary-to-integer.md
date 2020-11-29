@@ -22,7 +22,7 @@ def terminating_function(genyal_engine: GenyalEngine, target: int) -> bool:
 if __name__ == '__main__':
     factory = GeneFactory(generator=lambda: random.choice(['0', '1']))
     engine = GenyalEngine(fitness_function=binary_match, terminating_function=terminating_function)
-    engine.fitness_function_args = (1000,)
+    engine.fitness_function_args = (12345,)
     engine.create_population(50, 20, factory)
     engine.evolve(12345)
     print(engine.fittest.genes)
