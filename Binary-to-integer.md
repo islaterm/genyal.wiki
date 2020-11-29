@@ -10,9 +10,10 @@ import random
 from genyal.engine import GenyalEngine
 from genyal.genotype import GeneFactory
 
+
 def binary_match(candidates: str, target: int) -> float:
-    prod = int("".join(candidates), 2)
-    return -abs(target - prod)
+    actual_result = int("".join(candidates), 2)
+    return -abs(target - actual_result)
 
 
 def terminating_function(genyal_engine: GenyalEngine, target: int) -> bool:
