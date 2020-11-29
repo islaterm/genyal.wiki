@@ -5,6 +5,11 @@ In the following example the fitness function is defined in such a way that the 
 We also define the terminating function so it stops when the fittest individual achieves a fitness of 0.
 
 ```python
+import random
+
+from genyal.engine import GenyalEngine
+from genyal.genotype import GeneFactory
+
 def binary_match(candidates: str, target: int) -> float:
     prod = int("".join(candidates), 2)
     return -abs(target - prod)
