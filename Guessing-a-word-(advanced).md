@@ -39,7 +39,7 @@ def exact_match(engine: GenyalEngine, target: str) -> bool:
 ```
 
 Now we can setup and start the engine.
-Let's define add some interactivity to it as well:
+Let's add some interactivity to it as well:
 
 ```python
 if __name__ == '__main__':
